@@ -1,0 +1,4 @@
+*.class
+GeneratedProgram.java
+.idea/
+.vscode/
